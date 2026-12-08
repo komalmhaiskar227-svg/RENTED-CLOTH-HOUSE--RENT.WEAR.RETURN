@@ -1,0 +1,6 @@
+{
+  "name": "WEARORA",
+  "description": "WEARORA — rent. wear. return. Curated clothing rental marketplace for designer party wear, ethnic attire, formal suits, and wedding collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
